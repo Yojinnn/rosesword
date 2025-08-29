@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "rosesword",
+  "version": "${version}",
+
+  "name": "Rose Sword",
+  "description": "Adds the Rose Sword and Rose Armour. Requested by thatsus_guy aka Woody.",
+  "authors": [
+    "camoweed_"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+
+	"icon": "icon.png",
+  "license": "CC0-1.0",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+			"camoweed.rosesword.ModMain"
+    ],
+		"beforeGameStart": [
+			"camoweed.rosesword.ModMain"
+		],
+		"afterGameStart": [
+			"camoweed.rosesword.ModMain"
+		],
+    "initModels": [
+      "camoweed.rosesword.ModModels"
+    ],
+		"recipesReady": [
+			"camoweed.rosesword.ModRecipes"
+		]
+	},
+  "mixins": [
+      "rosesword.mixins.json"
+  ],
+
+  "depends": {
+		"minecraft": "*",
+    "fabricloader": ">=0.15.5"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/commons-lang3-3.12.0.jar"
+    }
+  ]
+}
